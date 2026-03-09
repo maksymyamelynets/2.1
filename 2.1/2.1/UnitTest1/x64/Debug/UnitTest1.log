@@ -1,0 +1,16 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+E:\2 Семестр\ООП\2.1\2.1\2.1\time.cpp(86,30): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+E:\2 Семестр\ООП\2.1\2.1\2.1\time.cpp(85,37): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+E:\2 Семестр\ООП\2.1\2.1\2.1\time.cpp(108,9): warning C4101: 'first': unreferenced local variable
+  (compiling source file '/UnitTest1.cpp')
+  
+E:\2 Семестр\ООП\2.1\2.1\2.1\time.cpp(108,16): warning C4101: 'second': unreferenced local variable
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library E:\2 Семестр\ООП\2.1\2.1\x64\Debug\UnitTest1.lib and object E:\2 Семестр\ООП\2.1\2.1\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> E:\2 Семестр\ООП\2.1\2.1\x64\Debug\UnitTest1.dll
